@@ -1,0 +1,1 @@
+{ "functions": { "api/image.js": { "maxDuration": 60 }, "api/agent.js": { "maxDuration": 30 } } }
